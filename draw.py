@@ -134,7 +134,7 @@ def main():
     f_sub = font(F_SANS, 25)
     d.text((28, 34), "WORLD NEWS  •  FRIDAY", font=f_kick, fill=GOLD)
     d.text((28, 66), "Tech & Science", font=f_title, fill=INK)
-    d.text((28, 146), "The day in technology and science — 4 December 2026",
+    d.text((28, 146), "Six stories shaping technology and science — 4 December 2026",
            font=f_sub, fill=MUTED)
     # date badge
     badge = (798, 36, 996, 128)
